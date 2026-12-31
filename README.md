@@ -6,6 +6,17 @@ items, it imports the export of its server from GitHub Pages.
 
 The three servers share the same data. Lost Eden (RK7) publishes its own.
 
+## Download
+
+| Server | Items | Version | Not in the game |
+|--------|-------|---------|-----------------|
+| RK4 | [rk4-items.json](https://nadybot.github.io/Items/rk4-items.json) | [version](https://nadybot.github.io/Items/rk4-items.json.version) | [rk4-not-in-game.json](https://nadybot.github.io/Items/rk4-not-in-game.json) |
+| RK5 | [rk5-items.json](https://nadybot.github.io/Items/rk5-items.json) | [version](https://nadybot.github.io/Items/rk5-items.json.version) | [rk5-not-in-game.json](https://nadybot.github.io/Items/rk5-not-in-game.json) |
+| RK6 | [rk6-items.json](https://nadybot.github.io/Items/rk6-items.json) | [version](https://nadybot.github.io/Items/rk6-items.json.version) | [rk6-not-in-game.json](https://nadybot.github.io/Items/rk6-not-in-game.json) |
+
+[SHA256SUMS](https://nadybot.github.io/Items/SHA256SUMS) has the checksums of all files. This page is also at
+<https://nadybot.github.io/Items/>, the sources are at <https://github.com/Nadybot/Items>.
+
 ## Layout
 
 ```text
@@ -15,7 +26,8 @@ patches/rk<n>/*.json     what we add on the server with the dimension number n o
 not-in-game/all.json     the AOIDs of items that are in the game on no server
 not-in-game/rk<n>/*.json more of them, for the server with the dimension number n only
 merger/                  the tool that merges the patches into the base
-bin/build.sh             builds the exports into dist/
+page/                    the tool that renders this README as the page of the site
+bin/build.sh             builds the exports and the page into dist/
 ```
 
 The format of the export is described in Nadybot's
@@ -43,7 +55,7 @@ A patch has the format of the export, but only `templates` and/or `families`:
 
 Patches only add. The build fails if a patch would replace a template, put a template into
 a second family, reference a missing template, use a QL outside 1..500, or contains unknown
-keys. See [AGENTS.md](AGENTS.md) for the full list.
+keys. See [AGENTS.md](https://github.com/Nadybot/Items/blob/main/AGENTS.md) for the full list.
 
 ## Not in the game
 
@@ -60,14 +72,13 @@ VERSION=test bin/build.sh   # before the data is committed
 
 ## Publishing
 
-Every push and pull request builds the exports. A push to `main` also publishes them at
-`https://nadybot.github.io/Items/rk<dimension>-items.json` and
-`https://nadybot.github.io/Items/rk<dimension>-not-in-game.json`. The bots look for changes
-once a day, and `!itemsupdate` imports them right away.
+Every push and pull request builds the exports. A push to `main` also publishes them on
+GitHub Pages, with this README as the index. The bots look for changes once a day, and
+`!itemsupdate` imports them right away.
 
 The version is `<game version>-<yyyymmdd>.<n>`, e.g. `18.08.58-20261231.1`: the UTC day of
 the last commit that changed the base, a patch of that server or the merger, and the number
 of such commits on that day. Other commits keep the version. The list of items not in the
 game has no version, the bots compare its contents.
 
-The repository is licensed [AGPL-3.0-or-later](LICENSE).
+The repository is licensed [AGPL-3.0-or-later](https://github.com/Nadybot/Items/blob/main/LICENSE).

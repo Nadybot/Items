@@ -25,11 +25,11 @@ jobs:
         with:
           go-version-file: merger/go.mod
           cache: false
-      - name: Test the merger
-        working-directory: merger
+      - name: Test the tools
         run: |
-          go vet ./...
-          go test ./...
+          for tool in merger page; do
+            (cd "$tool" && go vet ./... && go test ./...)
+          done
       - name: Build the exports
         run: bin/build.sh
       - name: Take the exports for GitHub Pages

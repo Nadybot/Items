@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the exports of all servers into dist/.
+# Build the exports of all servers and the page of the site into dist/.
 #
 #   bin/build.sh
 #
@@ -59,6 +59,7 @@ done
 tools=$(mktemp -d)
 trap 'rm -rf "$tools"' EXIT
 go build -C merger -o "$tools/merger" .
+go build -C page -o "$tools/page" .
 
 rm -rf "$out"
 mkdir "$out"
@@ -73,6 +74,7 @@ for dimension in "${dimensions[@]}"; do
 	not_in_game not-in-game/all.json not-in-game/rk"$dimension"/*.json \
 		>"$out/rk$dimension-not-in-game.json"
 done
+"$tools/page" README.md >"$out/index.html"
 
 cd "$out"
 sha256sum -- *.json *.version >SHA256SUMS

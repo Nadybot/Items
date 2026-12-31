@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{.Title}}</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: sans-serif; line-height: 1.5; margin: 0 auto; max-width: 60rem; padding: 0 1rem 2rem; color: #1f2430; background: #fff; }
+h1, h2 { margin-top: 2rem; }
+code, pre { font-family: monospace; font-size: 0.9rem; background: #f3f4f6; }
+pre { overflow-x: auto; padding: 0.75rem; }
+code { padding: 0.1rem 0.3rem; }
+pre > code { padding: 0; background: none; }
+table { border-collapse: collapse; margin: 1rem 0; display: block; overflow-x: auto; }
+th, td { border: 1px solid #d7d9de; padding: 0.3rem 0.6rem; text-align: left; }
+@media (prefers-color-scheme: dark) {
+body { color: #e6e8ee; background: #17181c; }
+code, pre { background: #24262c; }
+th, td { border-color: #3c3f47; }
+}
+</style>
+</head>
+<body>
+{{.Body}}</body>
+</html>

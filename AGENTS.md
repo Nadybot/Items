@@ -16,6 +16,8 @@ The importer is Nadybot's
 - **Version:** `<game version>-<yyyymmdd>.<n>`, counted from the git history per server
   (`bin/build.sh`), so a change of a patch is seen as well as a new one.
 - **Merger:** Go, standard library only.
+- **Site:** the README is its index, so links in it are absolute: they have to work on
+  GitHub and on the site.
 - **Patches never replace anything.** A patch only adds templates and/or
   families. The run aborts, without writing anything, if:
   - a patch template's AOID already exists in the base or in another patch,
@@ -65,6 +67,7 @@ patches reproduces the base exactly (`TestRoundTrip`):
 
 - `bin/build.sh`: versions, one merge per server, the lists of items not in
   the game, `SHA256SUMS`.
+- `page/`: renders the README as `index.html` (goldmark), in the look of the Recipes site.
 - `merger/export.go`: loading the base and patches, per-file checks, compact output.
 - `merger/merge.go`: the version and the cross-file checks.
 - `merger/main.go`: CLI, writing the files.
@@ -72,7 +75,7 @@ patches reproduces the base exactly (`TestRoundTrip`):
 
 ## Working rules
 
-- After a change of the merger: `cd merger && gofmt -l . && go vet ./... && go test ./...`;
+- After a change of a tool: `cd merger` (or `page`) `&& gofmt -l . && go vet ./... && go test ./...`;
   after any change `VERSION=test bin/build.sh`.
 - Code, comments, docs and commit messages in English.
 - No commits, all commits are done by a real person.
