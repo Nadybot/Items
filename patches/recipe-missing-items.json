@@ -1,0 +1,425 @@
+{
+	"templates": {
+		"145848": {
+			"name": "Compiled Algorithm (A Maker's Touch)",
+			"ql": 179,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 83118
+			}
+		},
+		"148848": {
+			"name": "Programmed Photon Particle Emitter (A Maker's Touch)",
+			"ql": 179,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 83706
+			}
+		},
+		"155544": {
+			"name": "Programmed Photon Particle Emitter (Improve Slashing Weapons)",
+			"ql": 30,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 83739
+			}
+		},
+		"155905": {
+			"name": "Programmed Photon Particle Emitter (Improve Crushing Weapons)",
+			"ql": 10,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 83640
+			}
+		},
+		"162221": {
+			"name": "Programmed Photon Particle Emitter (Shape Hard Armor)",
+			"ql": 60,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 144466
+			}
+		},
+		"162222": {
+			"name": "Programmed Photon Particle Emitter (Shape Soft Armor)",
+			"ql": 60,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 144476
+			}
+		},
+		"150817": {
+			"name": "Unfinished Bracelet of Arul Saba",
+			"ql": 200,
+			"stats": {
+				"0": 67108865,
+				"30": 1,
+				"79": 151026
+			}
+		},
+		"150850": {
+			"name": "Bracelet of Arul Saba",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 5,
+				"79": 151022,
+				"298": 1024,
+				"76": 2
+			}
+		},
+		"242677": {
+			"name": "Abhan Pattern 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229134
+			}
+		},
+		"231433": {
+			"name": "Bhotaar Pattern 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229142
+			}
+		},
+		"231434": {
+			"name": "Chi Pattern of  'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229137
+			}
+		},
+		"231435": {
+			"name": "Dom Pattern of 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229140
+			}
+		},
+		"231436": {
+			"name": "Aban-Bhotar Assembly of 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229135
+			}
+		},
+		"231437": {
+			"name": "Aban-Bhotar-Chi Assembly 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229136
+			}
+		},
+		"231438": {
+			"name": "Complete Blueprint Pattern of 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229138
+			}
+		},
+		"231439": {
+			"name": "Notum Crystal with Etched 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 229139
+			}
+		},
+		"231440": {
+			"name": "Novictalized Notum Crystal with 'Screech'",
+			"ql": 80,
+			"stats": {
+				"0": 25,
+				"30": 134217737,
+				"79": 229141
+			}
+		},
+		"157451": {
+			"name": "Unfinished Summer SMP",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 33156
+			}
+		},
+		"157452": {
+			"name": "Unfinished Summer SMP",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 33156
+			}
+		},
+		"157645": {
+			"name": "Unfinished IMI Tellus TT",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 13313
+			}
+		},
+		"157646": {
+			"name": "Unfinished IMI Tellus TT",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 13313
+			}
+		},
+		"157651": {
+			"name": "Unfinished Sol Chironis Systems",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 33154
+			}
+		},
+		"157652": {
+			"name": "Unfinished Sol Chironis Systems",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 33154
+			}
+		},
+		"157655": {
+			"name": "Unfinished Soft Pepper Pistol",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 113995
+			}
+		},
+		"157656": {
+			"name": "Unfinished Soft Pepper Pistol",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 113995
+			}
+		},
+		"157667": {
+			"name": "Unfinished Alsaqri Chemical Rifle",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 13312
+			}
+		},
+		"157668": {
+			"name": "Unfinished Alsaqri Chemical Rifle",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 13312
+			}
+		},
+		"157673": {
+			"name": "Unfinished HSR Explorer 661",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 29116
+			}
+		},
+		"157674": {
+			"name": "Unfinished HSR Explorer 661",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 29116
+			}
+		},
+		"162906": {
+			"name": "Unfinished Ithaca Ki12 Vulture",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 113989
+			}
+		},
+		"162907": {
+			"name": "Unfinished Ithaca Ki12 Vulture",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 113989
+			}
+		},
+		"162936": {
+			"name": "Unfinished River Seasons XP",
+			"ql": 1,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 29116
+			}
+		},
+		"162937": {
+			"name": "Unfinished River Seasons XP",
+			"ql": 200,
+			"stats": {
+				"0": 1,
+				"30": 1,
+				"79": 29116
+			}
+		}
+	},
+	"families": [
+		{
+			"name": "Unfinished Summer SMP",
+			"items": [
+				[
+					[
+						157451,
+						1
+					],
+					[
+						157452,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished IMI Tellus TT",
+			"items": [
+				[
+					[
+						157645,
+						1
+					],
+					[
+						157646,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished Sol Chironis Systems",
+			"items": [
+				[
+					[
+						157651,
+						1
+					],
+					[
+						157652,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished Soft Pepper Pistol",
+			"items": [
+				[
+					[
+						157655,
+						1
+					],
+					[
+						157656,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished Alsaqri Chemical Rifle",
+			"items": [
+				[
+					[
+						157667,
+						1
+					],
+					[
+						157668,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished HSR Explorer 661",
+			"items": [
+				[
+					[
+						157673,
+						1
+					],
+					[
+						157674,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished Ithaca Ki12 Vulture",
+			"items": [
+				[
+					[
+						162906,
+						1
+					],
+					[
+						162907,
+						200
+					]
+				]
+			]
+		},
+		{
+			"name": "Unfinished River Seasons XP",
+			"items": [
+				[
+					[
+						162936,
+						1
+					],
+					[
+						162937,
+						200
+					]
+				]
+			]
+		}
+	]
+}
